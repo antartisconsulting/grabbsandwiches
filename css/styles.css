@@ -278,6 +278,18 @@ ul{margin:0;padding:0;list-style:none}
 /* ---------------- Ubicación ---------------- */
 .location{padding:5rem 0 5.5rem;background:var(--cream-2)}
 .loc-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.loc-social{margin-top:2rem}
+.loc-social-label{font-family:var(--ff-display);font-weight:800;text-transform:uppercase;font-size:.78rem;
+  letter-spacing:.1em;color:var(--orange);display:block;margin-bottom:.7rem}
+.loc-social-links{display:flex;gap:.7rem;flex-wrap:wrap}
+.social-btn{display:inline-flex;align-items:center;gap:.55rem;
+  font-family:var(--ff-display);font-weight:800;font-size:.95rem;color:var(--brown);
+  background:#fff;border:1px solid rgba(44,26,16,.1);border-radius:999px;
+  padding:.55rem 1.1rem;box-shadow:var(--shadow-sm);
+  transition:transform .25s var(--ease), box-shadow .25s, color .25s, background .25s}
+.social-btn svg{color:var(--orange);transition:color .25s}
+.social-btn:hover{transform:translateY(-2px);box-shadow:var(--shadow);background:var(--orange);color:#fff}
+.social-btn:hover svg{color:#fff}
 .location-inner{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem;align-items:center}
 .loc-address{font-size:1.3rem;margin-top:1.3rem;line-height:1.5}
 .loc-meta{margin:1.6rem 0 2rem;display:flex;flex-direction:column;gap:1rem}
