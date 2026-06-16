@@ -182,7 +182,7 @@ ul{margin:0;padding:0;list-style:none}
 /* ---------------- Ticker ---------------- */
 .ticker{background:var(--brown);color:var(--cream);overflow:hidden;padding:.85rem 0}
 .ticker-track{display:flex;gap:2rem;align-items:center;white-space:nowrap;width:max-content;
-  animation:marquee 38s linear infinite}
+  animation:marquee var(--tick,38s) linear infinite}
 .ticker-track span{font-family:var(--ff-display);font-weight:800;font-size:1.05rem;letter-spacing:.04em}
 .ticker-track b{color:var(--mustard)}
 @keyframes marquee{to{transform:translateX(-50%)}}
@@ -237,9 +237,10 @@ ul{margin:0;padding:0;list-style:none}
 
 /* ---------------- Carta completa ---------------- */
 .carta{padding:4.8rem 0 5.4rem;background:var(--cream)}
-.carta-wrap{display:grid;grid-template-columns:1.35fr .85fr;gap:2.6rem;align-items:start}
-.carta-col-title{font-family:var(--ff-display);font-weight:900;font-size:1.45rem;text-transform:uppercase;
-  color:var(--brown);margin-bottom:1.1rem;padding-bottom:.6rem;border-bottom:3px solid var(--mustard)}
+.carta-single{max-width:840px;margin:0 auto}
+.carta-col-title{font-family:var(--ff-display);font-weight:900;font-size:1.5rem;text-transform:uppercase;
+  color:var(--brown);margin-bottom:1rem;padding-bottom:.6rem;border-bottom:3px solid var(--mustard)}
+.carta-col-title--mt{margin-top:3rem}
 .carta-list{display:flex;flex-direction:column}
 .ci{padding:1rem 0;border-bottom:1px dashed rgba(44,26,16,.16)}
 .ci:last-child{border-bottom:0}
@@ -249,18 +250,17 @@ ul{margin:0;padding:0;list-style:none}
 .ci-price{font-family:var(--ff-display);font-weight:900;font-size:1.08rem;color:var(--orange);white-space:nowrap}
 .ci-ing{margin-top:.3rem;font-size:.9rem;color:var(--brown-soft);max-width:60ch}
 
-/* bebidas */
-.carta-side{background:var(--cream-2);border:1px solid rgba(44,26,16,.08);
-  border-radius:var(--radius-lg);padding:1.6rem 1.6rem 1.8rem;box-shadow:var(--shadow-sm)}
-.drinks{display:flex;flex-direction:column;gap:1.2rem}
-.dgroup-title{font-family:var(--ff-display);font-weight:800;font-size:.95rem;text-transform:uppercase;
-  letter-spacing:.08em;color:var(--orange);margin-bottom:.5rem}
-.dlist{display:flex;flex-direction:column;gap:.4rem}
-.di{display:flex;align-items:baseline;gap:.5rem;font-size:.95rem}
-.di-name{color:var(--brown-soft);font-weight:600}
-.di-price{font-weight:800;color:var(--brown);white-space:nowrap}
+/* bebidas — mismo formato que los sándwiches, en la misma columna */
+.drinks{display:flex;flex-direction:column;gap:2rem}
+.dgroup-title{font-family:var(--ff-display);font-weight:800;font-size:1rem;text-transform:uppercase;
+  letter-spacing:.08em;color:var(--orange);margin-bottom:.4rem}
+.dlist{display:flex;flex-direction:column}
+.di{display:flex;align-items:baseline;gap:.5rem;padding:.7rem 0;border-bottom:1px dashed rgba(44,26,16,.16)}
+.di:last-child{border-bottom:0}
+.di-name{font-family:var(--ff-display);font-weight:700;font-size:1.04rem;color:var(--brown)}
+.di-price{font-family:var(--ff-display);font-weight:900;font-size:1.04rem;color:var(--orange);white-space:nowrap}
 
-.carta-note{margin-top:2.4rem;font-size:.86rem;color:var(--ink-60);max-width:80ch;
+.carta-note{margin:2.6rem auto 0;font-size:.86rem;color:var(--ink-60);max-width:840px;
   border-left:3px solid var(--mustard);padding-left:1rem}
 
 /* ---------------- Historia ---------------- */
@@ -316,7 +316,6 @@ ul{margin:0;padding:0;list-style:none}
   .hero-media{order:-1;transform:none}
   .story-inner{grid-template-columns:1fr;gap:2.2rem}
   .story-media{transform:none;order:-1}
-  .carta-wrap{grid-template-columns:1fr;gap:2rem}
   .location-inner{grid-template-columns:1fr}
   .order-grid{grid-template-columns:1fr}
   .footer-inner{grid-template-columns:1fr;gap:1.8rem}
@@ -342,6 +341,6 @@ ul{margin:0;padding:0;list-style:none}
   .doodles .d{stroke-dashoffset:0}
   /* Movimiento esencial de marca: la cinta sigue desplazándose lenta y el
      carrusel del hero sigue fundiendo, incluso con "reducir movimiento". */
-  .ticker-track{animation:marquee 60s linear infinite !important}
+  .ticker-track{animation:marquee var(--tick,60s) linear infinite !important}
   .hero-slide{transition:opacity .9s var(--ease) !important}
 }

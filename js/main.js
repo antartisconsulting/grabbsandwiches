@@ -175,7 +175,7 @@
       }).join("");
       return (
         '<div class="dgroup reveal">' +
-          '<h3 class="dgroup-title">' + esc(g.group) + "</h3>" +
+          '<h4 class="dgroup-title">' + esc(g.group) + "</h4>" +
           '<ul class="dlist">' + rows + "</ul>" +
         "</div>"
       );
@@ -217,6 +217,45 @@
         img.src = placeholderSVG(img.getAttribute("data-label"));
       }
     });
+  }
+
+  /* ----------------------------------------------------------------
+     6b) Cinta (marquee) — continua y sin huecos a cualquier ancho.
+        Repetimos la secuencia hasta que CADA mitad supere el ancho de
+        la pantalla; la animación mueve exactamente media pista (-50%),
+        así el bucle es perfecto. La velocidad es lenta y constante.
+  ---------------------------------------------------------------- */
+  var TICKER_PHRASES = ["STREET FOOD", "HECHO EN MADRID", "GRAB & GO", "PAN PERFECTO", "CAFÉ DE ESPECIALIDAD"];
+
+  function buildTicker() {
+    var ticker = document.querySelector(".ticker");
+    var track = document.querySelector(".ticker-track");
+    if (!ticker || !track) return;
+
+    var unit = TICKER_PHRASES.map(function (p) {
+      return "<span>" + esc(p) + "</span><b>✶</b>";
+    }).join("");
+
+    var half = unit;
+    track.innerHTML = half + half;
+    var guard = 0;
+    while (track.scrollWidth / 2 < ticker.offsetWidth + 80 && guard < 40) {
+      half += unit;
+      track.innerHTML = half + half;
+      guard++;
+    }
+    // velocidad constante ~45 px/s (lenta) según el ancho de media pista
+    var dur = Math.max(18, Math.round((track.scrollWidth / 2) / 45));
+    track.style.setProperty("--tick", dur + "s");
+  }
+
+  function initTicker() {
+    buildTicker();
+    var t;
+    window.addEventListener("resize", function () {
+      clearTimeout(t);
+      t = setTimeout(buildTicker, 200);
+    }, { passive: true });
   }
 
   /* ----------------------------------------------------------------
@@ -273,6 +312,7 @@
     renderCarta();
     renderDrinks();
     attachFallbacks();
+    initTicker();
     initNav();
     initHeader();
     initReveal();
