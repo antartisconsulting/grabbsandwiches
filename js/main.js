@@ -77,6 +77,39 @@
   }
 
   /* ----------------------------------------------------------------
+     2b) Carrusel del hero — los sándwiches van pasando uno a uno
+  ---------------------------------------------------------------- */
+  function initHeroSlider() {
+    var stage = document.getElementById("hero-slides");
+    var tag = document.getElementById("hero-tag");
+    if (!stage) return;
+
+    var list = SANDWICHES.filter(function (s) { return s.img; });
+    stage.innerHTML = list.map(function (s, i) {
+      return (
+        '<div class="hero-slide bg-' + s.bg + (i === 0 ? " on" : "") + '">' +
+          '<img src="' + s.img + '" alt="Sándwich ' + esc(s.name) + ' de Grab" ' +
+            'data-label="' + esc(s.name) + '"' + (i === 0 ? "" : ' loading="lazy"') + ">" +
+        "</div>"
+      );
+    }).join("");
+
+    var slides = stage.querySelectorAll(".hero-slide");
+    var i = 0;
+    if (tag) tag.textContent = list[0].name;
+    if (slides.length < 2) return;
+
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    setInterval(function () {
+      slides[i].classList.remove("on");
+      i = (i + 1) % slides.length;
+      slides[i].classList.add("on");
+      if (tag) tag.textContent = list[i].name;
+    }, reduce ? 6000 : 3200);
+  }
+
+  /* ----------------------------------------------------------------
      3) Tarjetas destacadas (los sándwiches con foto real de marca)
   ---------------------------------------------------------------- */
   function renderFeatured() {
@@ -235,6 +268,7 @@
 
   /* ---------------------------------------------------------------- */
   document.addEventListener("DOMContentLoaded", function () {
+    initHeroSlider();
     renderFeatured();
     renderCarta();
     renderDrinks();

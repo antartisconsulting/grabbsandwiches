@@ -98,8 +98,11 @@
           <p class="hero-lead">Pan elegido a mano, rellenos con carácter y nada de medias tintas. Nueve clásicos para llevar, recién hechos.</p>
 
           <div class="hero-cta">
-            <a href="#destacados" class="btn btn-primary">Ver los sándwiches</a>
-            <a href="#ubicacion" class="btn btn-ghost">Cómo llegar</a>
+            <a href="https://www.ubereats.com/es/search?q=Grab%20Sandwiches" target="_blank" rel="noopener" class="btn btn-uber">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4 4h11a5 5 0 0 1 5 5v3H9.5A2.5 2.5 0 0 0 7 14.5 2.5 2.5 0 0 0 9.5 17H20v3H4z"/></svg>
+              Pedir en Uber Eats
+            </a>
+            <a href="#carta" class="btn btn-ghost">Ver la carta</a>
           </div>
 
           <a class="hero-pin" href="#ubicacion">
@@ -108,11 +111,11 @@
           </a>
         </div>
 
-        <figure class="hero-media reveal">
+        <figure class="hero-media reveal" aria-label="Sándwiches de Grab">
           <span class="checker checker-tr" aria-hidden="true"></span>
-          <img src="images/gallery-roast.jpg" alt="Roast Beef Pepper Sauce de Grab cortado a la mitad mostrando el relleno" data-label="Roast Beef · Grab" />
+          <div class="hero-slides" id="hero-slides"><!-- slides inyectados por js/main.js --></div>
           <span class="checker checker-bl" aria-hidden="true"></span>
-          <span class="hero-tag">Roast Beef Pepper Sauce</span>
+          <span class="hero-tag" id="hero-tag" aria-live="polite"></span>
         </figure>
       </div>
     </section>
@@ -186,54 +189,6 @@
       </div>
     </section>
 
-    <!-- =====================================================  GALERÍA  ===================================================== -->
-    <section class="gallery" id="galeria">
-      <div class="container">
-        <div class="section-head center">
-          <p class="kicker">Galería</p>
-          <h2 class="section-title">ASÍ SE VIVE GRAB.</h2>
-        </div>
-      </div>
-      <div class="gallery-grid">
-        <figure class="g g1 reveal"><img src="images/gallery-carta.jpg" alt="Ilustración con los sándwiches de la carta de Grab" data-label="Carta Grab"></figure>
-        <figure class="g g2 reveal"><img src="images/gallery-pack.jpg" alt="Cajas de Grab apiladas con su patrón de damero" data-label="Packaging"></figure>
-        <figure class="g g3 reveal"><img src="images/gallery-meatball.jpg" alt="Sándwich Meatball de Grab sobre fondo naranja de marca" data-label="Meatball"></figure>
-        <figure class="g g4 reveal"><img src="images/onion-soup.jpg" alt="Sándwich Onion Soup de Grab" data-label="Onion Soup"></figure>
-        <figure class="g g5 reveal"><img src="images/french-dip.jpg" alt="Sándwich French Dip de Grab con su jugo de carne" data-label="French Dip"></figure>
-      </div>
-    </section>
-
-    <!-- =====================================================  GRAB & GO  ===================================================== -->
-    <section class="order" id="grabandgo">
-      <div class="container">
-        <div class="section-head center">
-          <p class="kicker">Grab &amp; go</p>
-          <h2 class="section-title">PÍDELO Y TIRA MILLAS.</h2>
-        </div>
-
-        <div class="order-grid">
-          <article class="order-card reveal">
-            <span class="oc-icon" aria-hidden="true">🥪</span>
-            <h3>En tienda</h3>
-            <p>Elige tu clásico en el mostrador y te lo preparamos al momento.</p>
-            <a href="#ubicacion" class="btn btn-dark btn-sm">Cómo llegar</a>
-          </article>
-          <article class="order-card reveal">
-            <span class="oc-icon" aria-hidden="true">☕</span>
-            <h3>Café para llevar</h3>
-            <p>Espresso, flat white o matcha latte para acompañar tu sándwich.</p>
-            <a href="#carta" class="btn btn-dark btn-sm">Ver bebidas</a>
-          </article>
-          <article class="order-card reveal">
-            <span class="oc-icon" aria-hidden="true">📲</span>
-            <h3>Síguenos</h3>
-            <p>Novedades, fuera de carta y dónde encontrarnos en @grab.sandwiches.</p>
-            <a href="https://www.instagram.com/grab.sandwiches/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Instagram</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <!-- =====================================================  UBICACIÓN  ===================================================== -->
     <section class="location" id="ubicacion">
       <div class="container location-inner">
@@ -259,7 +214,13 @@
             </li>
           </ul>
 
-          <a href="https://www.google.com/maps/dir/?api=1&destination=Traves%C3%ADa%20de%20San%20Mateo%2016%2C%20Madrid" target="_blank" rel="noopener" class="btn btn-primary">Cómo llegar</a>
+          <div class="loc-cta">
+            <a href="https://www.ubereats.com/es/search?q=Grab%20Sandwiches" target="_blank" rel="noopener" class="btn btn-uber">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4 4h11a5 5 0 0 1 5 5v3H9.5A2.5 2.5 0 0 0 7 14.5 2.5 2.5 0 0 0 9.5 17H20v3H4z"/></svg>
+              Pedir en Uber Eats
+            </a>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=Traves%C3%ADa%20de%20San%20Mateo%2016%2C%20Madrid" target="_blank" rel="noopener" class="btn btn-ghost">Cómo llegar</a>
+          </div>
         </div>
 
         <div class="location-map reveal">
@@ -291,12 +252,11 @@
           <h4>Carta</h4>
           <a href="#destacados">Sándwiches</a>
           <a href="#carta">Carta y bebidas</a>
-          <a href="#galeria">Galería</a>
+          <a href="#historia">Nuestra historia</a>
         </div>
         <div>
-          <h4>Grab</h4>
-          <a href="#historia">Nuestra historia</a>
-          <a href="#grabandgo">Grab &amp; go</a>
+          <h4>Pedir</h4>
+          <a href="https://www.ubereats.com/es/search?q=Grab%20Sandwiches" target="_blank" rel="noopener">Uber Eats</a>
           <a href="#ubicacion">Cómo llegar</a>
         </div>
         <div>
