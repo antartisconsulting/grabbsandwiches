@@ -6,15 +6,15 @@
 
   <!-- ===== SEO ===== -->
   <title>Grab · Sándwiches que te hacen salir | Hechos en Madrid</title>
-  <meta name="description" content="Grab — sándwiches grab & go hechos en Madrid. Ingredientes de calidad, combinaciones únicas y mucho carácter. Pide ahora, delivery o recoge en tienda en Travesía de San Mateo 16." />
+  <meta name="description" content="Grab — sándwiches grab & go hechos en Madrid. Nueve sándwiches con nombre propio, café de especialidad y mucho carácter. Travesía de San Mateo 16, Madrid." />
   <meta name="theme-color" content="#E8521E" />
   <link rel="canonical" href="https://grabsandwiches.com/" />
 
   <!-- ===== Open Graph ===== -->
   <meta property="og:type" content="restaurant" />
   <meta property="og:title" content="Grab · Sándwiches que te hacen salir" />
-  <meta property="og:description" content="Sándwiches grab & go hechos en Madrid. Ingredientes de calidad, combinaciones únicas y mucho carácter." />
-  <meta property="og:image" content="images/hero-grab.jpg" />
+  <meta property="og:description" content="Sándwiches grab & go hechos en Madrid. Nueve clásicos con nombre propio y mucho carácter." />
+  <meta property="og:image" content="images/gallery-roast.jpg" />
   <meta property="og:locale" content="es_ES" />
 
   <!-- ===== Fonts ===== -->
@@ -30,16 +30,19 @@
     "@context": "https://schema.org",
     "@type": "Restaurant",
     "name": "Grab",
-    "description": "Sándwiches grab & go hechos en Madrid. Ingredientes de calidad, combinaciones únicas y mucho carácter.",
+    "description": "Sándwiches grab & go hechos en Madrid. Nueve clásicos con nombre propio y mucho carácter.",
     "servesCuisine": "Sandwiches",
-    "image": "images/hero-grab.jpg",
+    "priceRange": "€€",
+    "image": "images/gallery-roast.jpg",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Travesía de San Mateo 16",
+      "postalCode": "28004",
       "addressLocality": "Madrid",
       "addressCountry": "ES"
     },
-    "hasMenu": "#menu",
+    "sameAs": ["https://www.instagram.com/grab.sandwiches/"],
+    "hasMenu": "#carta",
     "acceptsReservations": "False"
   }
   </script>
@@ -54,14 +57,14 @@
       <a href="#top" class="brand" aria-label="Grab — inicio">Grab</a>
 
       <nav class="nav-desktop" aria-label="Principal">
-        <a href="#menu">Menú</a>
-        <a href="#historia">Nuestra historia</a>
+        <a href="#destacados">Sándwiches</a>
+        <a href="#carta">Carta</a>
+        <a href="#historia">Historia</a>
         <a href="#ubicacion">Dónde estamos</a>
-        <a href="#delivery">Delivery</a>
       </nav>
 
       <div class="header-actions">
-        <a href="#pedir" class="btn btn-primary btn-sm">Pide ahora</a>
+        <a href="#ubicacion" class="btn btn-primary btn-sm">Ven a por el tuyo</a>
         <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-nav">
           <span></span><span></span><span></span>
         </button>
@@ -69,11 +72,11 @@
     </div>
 
     <nav class="nav-mobile" id="mobile-nav" aria-label="Móvil">
-      <a href="#menu">Menú</a>
-      <a href="#historia">Nuestra historia</a>
+      <a href="#destacados">Sándwiches</a>
+      <a href="#carta">Carta</a>
+      <a href="#historia">Historia</a>
       <a href="#ubicacion">Dónde estamos</a>
-      <a href="#delivery">Delivery</a>
-      <a href="#pedir" class="btn btn-primary">Pide ahora</a>
+      <a href="#ubicacion" class="btn btn-primary">Ven a por el tuyo</a>
     </nav>
   </header>
 
@@ -81,7 +84,6 @@
 
     <!-- =====================================================  HERO  ===================================================== -->
     <section class="hero">
-      <!-- doodles -->
       <svg class="doodles" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true">
         <path class="d d-yellow" d="M-20,120 C220,40 360,260 560,150 760,40 940,230 1240,120" />
         <path class="d d-green"  d="M-20,250 C260,360 420,120 640,250 880,400 1020,180 1240,300" />
@@ -91,13 +93,13 @@
 
       <div class="container hero-inner">
         <div class="hero-copy reveal">
+          <span class="hero-badge">Grab &amp; go · Madrid</span>
           <h1 class="hero-title">SÁNDWICHES<br>QUE TE HACEN<br><span class="hl">SALIR.</span></h1>
-          <p class="hero-lead">Ingredientes de calidad, combinaciones únicas y mucho carácter.</p>
-          <p class="hero-sub">Hechos en Madrid, para disfrutarlos donde quieras.</p>
+          <p class="hero-lead">Pan elegido a mano, rellenos con carácter y nada de medias tintas. Nueve clásicos para llevar, recién hechos.</p>
 
           <div class="hero-cta">
-            <a href="#pedir" class="btn btn-primary">Pide ahora</a>
-            <a href="#menu" class="btn btn-ghost">Ver menú</a>
+            <a href="#destacados" class="btn btn-primary">Ver los sándwiches</a>
+            <a href="#ubicacion" class="btn btn-ghost">Cómo llegar</a>
           </div>
 
           <a class="hero-pin" href="#ubicacion">
@@ -108,8 +110,9 @@
 
         <figure class="hero-media reveal">
           <span class="checker checker-tr" aria-hidden="true"></span>
-          <img src="images/hero-grab.jpg" alt="Sándwich Grab recién hecho en su packaging naranja junto a un café para llevar" data-label="Foto hero · sándwich + café" />
+          <img src="images/gallery-roast.jpg" alt="Roast Beef Pepper Sauce de Grab cortado a la mitad mostrando el relleno" data-label="Roast Beef · Grab" />
           <span class="checker checker-bl" aria-hidden="true"></span>
+          <span class="hero-tag">Roast Beef Pepper Sauce</span>
         </figure>
       </div>
     </section>
@@ -117,21 +120,49 @@
     <!-- =====================================================  TICKER  ===================================================== -->
     <div class="ticker" aria-hidden="true">
       <div class="ticker-track">
-        <span>STREET FOOD</span><b>✶</b><span>HECHO EN MADRID</span><b>✶</b><span>GRAB &amp; GO</span><b>✶</b><span>PAN PERFECTO</span><b>✶</b><span>MUCHO CARÁCTER</span><b>✶</b>
-        <span>STREET FOOD</span><b>✶</b><span>HECHO EN MADRID</span><b>✶</b><span>GRAB &amp; GO</span><b>✶</b><span>PAN PERFECTO</span><b>✶</b><span>MUCHO CARÁCTER</span><b>✶</b>
+        <span>STREET FOOD</span><b>✶</b><span>HECHO EN MADRID</span><b>✶</b><span>GRAB &amp; GO</span><b>✶</b><span>PAN PERFECTO</span><b>✶</b><span>CAFÉ DE ESPECIALIDAD</span><b>✶</b>
+        <span>STREET FOOD</span><b>✶</b><span>HECHO EN MADRID</span><b>✶</b><span>GRAB &amp; GO</span><b>✶</b><span>PAN PERFECTO</span><b>✶</b><span>CAFÉ DE ESPECIALIDAD</span><b>✶</b>
       </div>
     </div>
 
-    <!-- =====================================================  CLÁSICOS  ===================================================== -->
-    <section class="classics" id="menu">
+    <!-- =====================================================  DESTACADOS  ===================================================== -->
+    <section class="featured" id="destacados">
       <div class="container">
         <div class="section-head">
-          <p class="kicker">Nuestros clásicos</p>
-          <h2 class="section-title">7 CLÁSICOS.<br>7 RAZONES.</h2>
-          <p class="section-text">Siete sándwiches con nombre propio. Pan elegido a mano, relleno con carácter y nada de medias tintas.</p>
+          <p class="kicker">Los sándwiches</p>
+          <h2 class="section-title">CADA UNO,<br>UN CLÁSICO.</h2>
+          <p class="section-text">Del jamón y queso de toda la vida al French Dip más jugoso. Estas son las fotos reales de carta — el sándwich que ves es el que te llevas.</p>
         </div>
 
-        <div class="cards" id="cards"><!-- cards injected/listed below --></div>
+        <div class="cards" id="cards"><!-- tarjetas inyectadas por js/main.js --></div>
+      </div>
+    </section>
+
+    <!-- =====================================================  CARTA COMPLETA  ===================================================== -->
+    <section class="carta" id="carta">
+      <div class="container">
+        <div class="section-head center">
+          <p class="kicker">Carta</p>
+          <h2 class="section-title">TODO LO QUE HAY.</h2>
+          <p class="section-text" style="margin-inline:auto">Precios oficiales. Cada sándwich lleva sus alérgenos indicados.</p>
+        </div>
+
+        <div class="carta-wrap">
+          <div class="carta-col">
+            <h3 class="carta-col-title">Sándwiches</h3>
+            <ul class="carta-list" id="carta-list"><!-- inyectado --></ul>
+          </div>
+
+          <aside class="carta-side">
+            <h3 class="carta-col-title">Bebidas</h3>
+            <div class="drinks" id="drinks-list"><!-- inyectado --></div>
+          </aside>
+        </div>
+
+        <p class="carta-note">
+          Alérgenos presentes en la carta: gluten, huevos, frutos secos, pescado, leche, mostaza y moluscos.
+          Si tienes alguna alergia o intolerancia, pregunta a nuestro equipo antes de pedir.
+        </p>
       </div>
     </section>
 
@@ -139,7 +170,7 @@
     <section class="story" id="historia">
       <div class="container story-inner">
         <figure class="story-media reveal">
-          <img src="images/local-grab.jpg" alt="Interior del local de Grab en Madrid con su barra y estantería de producto" data-label="Local · interior Grab" />
+          <img src="images/gallery-pack.jpg" alt="Packaging de Grab — cajas con el logo en su patrón de damero" data-label="Packaging Grab" />
         </figure>
         <div class="story-copy reveal">
           <p class="kicker">Nuestra historia</p>
@@ -148,7 +179,7 @@
           <p>El resultado son sándwiches rápidos, sabrosos y pensados para llevar. Estética urbana, ingredientes de calidad y mucho carácter en cada bocado.</p>
           <div class="story-stats">
             <div><b>+30</b><span>obradores catados</span></div>
-            <div><b>7</b><span>clásicos con nombre</span></div>
+            <div><b>9</b><span>clásicos con nombre</span></div>
             <div><b>100%</b><span>hecho en Madrid</span></div>
           </div>
         </div>
@@ -164,41 +195,40 @@
         </div>
       </div>
       <div class="gallery-grid">
-        <figure class="g g1 reveal"><img src="images/gallery-1.jpg" alt="Cliente disfrutando de un sándwich Grab" data-label="Cliente"></figure>
-        <figure class="g g2 reveal"><img src="images/gallery-2.jpg" alt="Detalle del packaging de Grab con patrón de damero" data-label="Packaging"></figure>
-        <figure class="g g3 reveal"><img src="images/gallery-3.jpg" alt="Barra del local de Grab con el equipo" data-label="Equipo / barra"></figure>
-        <figure class="g g4 reveal"><img src="images/gallery-4.jpg" alt="Fachada de la tienda Grab en Madrid" data-label="Fachada"></figure>
-        <figure class="g g5 reveal"><img src="images/gallery-5.jpg" alt="Sándwich Grab abierto mostrando el relleno" data-label="Producto"></figure>
+        <figure class="g g1 reveal"><img src="images/gallery-carta.jpg" alt="Ilustración con los sándwiches de la carta de Grab" data-label="Carta Grab"></figure>
+        <figure class="g g2 reveal"><img src="images/gallery-pack.jpg" alt="Cajas de Grab apiladas con su patrón de damero" data-label="Packaging"></figure>
+        <figure class="g g3 reveal"><img src="images/gallery-meatball.jpg" alt="Sándwich Meatball de Grab sobre fondo naranja de marca" data-label="Meatball"></figure>
+        <figure class="g g4 reveal"><img src="images/onion-soup.jpg" alt="Sándwich Onion Soup de Grab" data-label="Onion Soup"></figure>
+        <figure class="g g5 reveal"><img src="images/french-dip.jpg" alt="Sándwich French Dip de Grab con su jugo de carne" data-label="French Dip"></figure>
       </div>
     </section>
 
-    <!-- =====================================================  DELIVERY / PEDIR  ===================================================== -->
-    <section class="order" id="delivery">
+    <!-- =====================================================  GRAB & GO  ===================================================== -->
+    <section class="order" id="grabandgo">
       <div class="container">
-        <div class="section-head center" id="pedir">
-          <p class="kicker">Pide ahora</p>
-          <h2 class="section-title">DISFRÚTALO DONDE QUIERAS.</h2>
+        <div class="section-head center">
+          <p class="kicker">Grab &amp; go</p>
+          <h2 class="section-title">PÍDELO Y TIRA MILLAS.</h2>
         </div>
 
         <div class="order-grid">
           <article class="order-card reveal">
-            <span class="oc-icon" aria-hidden="true">🛵</span>
-            <h3>Delivery</h3>
-            <p>Rápido y directo a tu puerta.</p>
-            <!-- TODO: sustituye href por tu enlace real de delivery (Glovo / Uber Eats / Just Eat) -->
-            <a href="#" class="btn btn-primary btn-sm">Pedir a domicilio</a>
-          </article>
-          <article class="order-card reveal">
-            <span class="oc-icon" aria-hidden="true">🛍️</span>
-            <h3>Recoge en tienda</h3>
-            <p>Elige tu pedido y pásate a buscarlo.</p>
+            <span class="oc-icon" aria-hidden="true">🥪</span>
+            <h3>En tienda</h3>
+            <p>Elige tu clásico en el mostrador y te lo preparamos al momento.</p>
             <a href="#ubicacion" class="btn btn-dark btn-sm">Cómo llegar</a>
           </article>
           <article class="order-card reveal">
-            <span class="oc-icon" aria-hidden="true">📍</span>
-            <h3>Estamos en</h3>
-            <p>Travesía de San Mateo 16, Madrid.</p>
-            <a href="https://www.google.com/maps/dir/?api=1&destination=Traves%C3%ADa%20de%20San%20Mateo%2016%2C%20Madrid" target="_blank" rel="noopener" class="btn btn-dark btn-sm">Abrir en Maps</a>
+            <span class="oc-icon" aria-hidden="true">☕</span>
+            <h3>Café para llevar</h3>
+            <p>Espresso, flat white o matcha latte para acompañar tu sándwich.</p>
+            <a href="#carta" class="btn btn-dark btn-sm">Ver bebidas</a>
+          </article>
+          <article class="order-card reveal">
+            <span class="oc-icon" aria-hidden="true">📲</span>
+            <h3>Síguenos</h3>
+            <p>Novedades, fuera de carta y dónde encontrarnos en @grab.sandwiches.</p>
+            <a href="https://www.instagram.com/grab.sandwiches/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Instagram</a>
           </article>
         </div>
       </div>
@@ -215,16 +245,17 @@
             28004 · Madrid
           </p>
 
-          <!-- Horarios: rellena con tus horarios oficiales. -->
           <ul class="loc-meta">
             <li>
               <span class="lm-label">Horario</span>
-              <span class="lm-value">Consulta el horario actualizado en Google</span>
+              <span class="lm-value">Consulta el horario actualizado en <a href="https://www.google.com/maps/search/?api=1&query=Grab%20sandwiches%20Traves%C3%ADa%20de%20San%20Mateo%2016%20Madrid" target="_blank" rel="noopener">Google</a></span>
             </li>
             <li>
               <span class="lm-label">Contacto</span>
-              <!-- TODO: añade tu teléfono e Instagram reales -->
-              <span class="lm-value"><a href="#">Instagram</a> · <a href="#">Teléfono</a></span>
+              <span class="lm-value">
+                <a href="https://www.instagram.com/grab.sandwiches/" target="_blank" rel="noopener">@grab.sandwiches</a>
+                · <a href="mailto:grabsandwiches@gmail.com">grabsandwiches@gmail.com</a>
+              </span>
             </li>
           </ul>
 
@@ -257,22 +288,21 @@
 
       <div class="footer-cols">
         <div>
-          <h4>Menú</h4>
-          <a href="#menu">Los 7 clásicos</a>
-          <a href="#historia">Nuestra historia</a>
+          <h4>Carta</h4>
+          <a href="#destacados">Sándwiches</a>
+          <a href="#carta">Carta y bebidas</a>
           <a href="#galeria">Galería</a>
         </div>
         <div>
-          <h4>Pedir</h4>
-          <a href="#delivery">Delivery</a>
-          <a href="#pedir">Recoge en tienda</a>
+          <h4>Grab</h4>
+          <a href="#historia">Nuestra historia</a>
+          <a href="#grabandgo">Grab &amp; go</a>
           <a href="#ubicacion">Cómo llegar</a>
         </div>
         <div>
           <h4>Síguenos</h4>
-          <!-- TODO: enlaces reales -->
-          <a href="#">Instagram</a>
-          <a href="#ubicacion">Dónde estamos</a>
+          <a href="https://www.instagram.com/grab.sandwiches/" target="_blank" rel="noopener">Instagram</a>
+          <a href="mailto:grabsandwiches@gmail.com">Email</a>
         </div>
       </div>
     </div>

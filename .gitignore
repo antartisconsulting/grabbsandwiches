@@ -6,3 +6,12 @@ desktop.ini
 # Editor / local
 *.log
 node_modules/
+
+# Material de origen (capturas de WhatsApp) y artefactos temporales
+Fotos/
+WhatsApp Image*.jpeg
+WhatsApp Image*.jpg
+_sheet*.jpg
+_crops.jpg
+_cand*.jpg
+images/_tmp_*.jpg

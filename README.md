@@ -2,7 +2,7 @@
 
 Landing page responsive para **Grab**, marca de sándwiches grab & go de Madrid.
 Estética urbana, retro-moderna y muy colorida, fiel a la identidad real de la marca
-(naranja, crema, mostaza, marrón + acentos verde/azul/amarillo y patrón de damero).
+(naranja, crema, mostaza, marrón + acentos verde/azul/lila y patrón de damero).
 
 ## Estructura
 
@@ -10,40 +10,46 @@ Estética urbana, retro-moderna y muy colorida, fiel a la identidad real de la m
 Grab/
 ├── index.html        # Estructura + SEO + datos estructurados
 ├── css/styles.css    # Sistema de diseño y estilos
-├── js/main.js        # Carta (7 clásicos), nav móvil, animaciones, fallback de fotos
-└── images/           # Tus fotos reales (ver images/README.md)
+├── js/main.js        # Carta oficial (9 sándwiches + bebidas), nav, animaciones
+└── images/           # Fotos reales de Grab (ver images/README.md)
 ```
 
 ## Cómo verla
 
-Es estática: abre `index.html` en el navegador, o sírvela con cualquier servidor:
+Es estática: abre `index.html` en el navegador o sírvela con cualquier servidor:
 
 ```bash
-# opción rápida con Python
 python -m http.server 5173
 # luego abre http://localhost:5173
 ```
 
-## Qué ya está hecho (datos reales, nada inventado)
+## Qué incluye (datos reales, nada inventado)
 
-- Titular, claim y subtítulo de marca.
-- Los **7 clásicos** con nombres e ingredientes reales (editables en `js/main.js`).
-- Historia real (Madeleine & Emerik, +30 obradores — Guía Repsol).
-- Dirección: **Travesía de San Mateo 16, Madrid** + mapa embebido y botón "Cómo llegar".
-- SEO básico (title, description, Open Graph, schema.org Restaurant), accesibilidad
+- **Hero** con el Roast Beef cortado a la mitad y el claim de marca.
+- **Los sándwiches**: 7 tarjetas con la foto real de carta, cada una sobre su
+  fondo de marca (crema o mostaza), con precio e ingredientes oficiales.
+- **Carta completa**: los **9 sándwiches** con precios y alérgenos + toda la
+  carta de **bebidas** (café, iced, cold drinks, vino y cerveza) con precios.
+- **Historia** real (Madeleine & Emerik, +30 obradores catados).
+- **Galería** con packaging, producto y la ilustración de la carta.
+- **Ubicación**: Travesía de San Mateo 16, 28004 Madrid + mapa y "Cómo llegar".
+- **Contacto**: Instagram [@grab.sandwiches](https://www.instagram.com/grab.sandwiches/)
+  y email grabsandwiches@gmail.com.
+- SEO (title, description, Open Graph, schema.org Restaurant), accesibilidad
   (skip-link, contraste, `prefers-reduced-motion`) y diseño responsive.
-
-## Qué tienes que rellenar (marcado con `TODO` en el código)
-
-1. **Fotos reales** → carpeta `images/` (ver `images/README.md`).
-2. **Horarios oficiales** → `index.html`, sección `#ubicacion` (`<ul class="loc-meta">`).
-3. **Teléfono e Instagram** → `index.html` (busca `<!-- TODO -->`).
-4. **Enlace de delivery** real (Glovo / Uber Eats / Just Eat) → botón "Pedir a domicilio".
-
-No se han inventado precios, horarios ni productos. Todo lo no confirmado queda como
-campo editable, no como dato falso.
 
 ## Editar la carta
 
-Toda la carta vive en el array `CLASSICS` de `js/main.js`: cambia nombre,
-ingredientes, `extra`, la imagen o el color (`mustard: true/false`) sin tocar el HTML.
+Toda la carta vive en `js/main.js`:
+
+- `SANDWICHES` → nombre, precio, ingredientes, alérgenos, foto y color de fondo.
+- `DRINKS` → grupos de bebidas con sus precios.
+
+Cambiar un dato ahí actualiza tanto las tarjetas destacadas como la lista de la
+carta automáticamente, sin tocar el HTML.
+
+## Notas
+
+- Todas las fotos son reales de Grab (carta oficial / Instagram). No se usa IA
+  para la comida, ni stock, ni se inventan productos o precios.
+- Los precios y alérgenos provienen de la carta oficial fotografiada.

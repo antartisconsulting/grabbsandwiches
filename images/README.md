@@ -1,27 +1,37 @@
 # Fotos de Grab — guía rápida
 
-Suelta aquí tus **fotos reales** con estos nombres EXACTOS y aparecerán solas en la
-web (no hay que tocar el código). Mientras no exista una imagen, se muestra un
-marcador con los colores de la marca — nunca comida generada por IA ni stock.
+Todas las imágenes de esta carpeta son **fotos reales de Grab** (carta oficial,
+packaging e Instagram @grab.sandwiches), recortadas y optimizadas para web.
+No se ha generado comida con IA ni se ha usado stock.
 
-Formato recomendado: `.jpg`, horizontal, mín. 1200px de ancho, optimizada (<300 KB).
+## Sándwiches (fotos de carta, sobre su fondo real de marca)
 
-| Archivo                  | Dónde aparece                        | Sugerencia de foto                      |
-|--------------------------|--------------------------------------|-----------------------------------------|
-| `hero-grab.jpg`          | Hero principal                       | Sándwich + café en packaging naranja    |
-| `onion-soup.jpg`         | Card 01 · Onion Soup                 | Story real del Onion Soup               |
-| `meatball.jpg`           | Card 02 · Meatball                   | Foto real del Meatball                  |
-| `french-dip.jpg`         | Card 03 · French Dip                 | Foto real del French Dip                |
-| `chicken-vodka.jpg`      | Card 04 · Chicken Vodka              | Foto real del Chicken Vodka             |
-| `roast-beef.jpg`         | Card 05 · Roast Beef Pepper Sauce    | Story real del Roast Beef               |
-| `kimchi-chicken.jpg`     | Card 06 · Kimchi Chicken             | Foto real del Kimchi Chicken            |
-| `parisian.jpg`           | Card 07 · Parisian                   | Foto real del Parisian                  |
-| `local-grab.jpg`         | Sección "Nuestra historia"           | Interior del local / barra              |
-| `gallery-1.jpg`          | Galería (vertical, grande)           | Cliente disfrutando                     |
-| `gallery-2.jpg`          | Galería                              | Packaging / damero                      |
-| `gallery-3.jpg`          | Galería (ancho)                      | Equipo / barra                          |
-| `gallery-4.jpg`          | Galería                              | Fachada de la tienda                    |
-| `gallery-5.jpg`          | Galería                              | Producto abierto                        |
+| Archivo                  | Sándwich                     | Fondo    |
+|--------------------------|------------------------------|----------|
+| `parisian.jpg`           | Parisian                     | mostaza  |
+| `onion-soup.jpg`         | Onion Soup                   | crema    |
+| `kimchi-chicken.jpg`     | Kimchi Chicken               | crema    |
+| `chicken-vodka.jpg`      | Chicken Vodka                | mostaza  |
+| `meatball.jpg`           | Meatball                     | crema    |
+| `roast-beef.jpg`         | Roast Beef Pepper Sauce      | crema    |
+| `french-dip.jpg`         | French Dip                   | mostaza  |
 
-> Consejo: exporta a la misma proporción que el hueco (las cards son 4:3) para que
-> no se recorten partes importantes del sándwich.
+> El *Croissant de Jamón y Queso* y el *Kimchi Melt* aparecen en la carta de
+> precios pero no tienen foto propia de marca, así que se listan solo como texto.
+
+## Marca y galería
+
+| Archivo                  | Dónde aparece                                   |
+|--------------------------|-------------------------------------------------|
+| `gallery-roast.jpg`      | Hero · Roast Beef cortado a la mitad            |
+| `gallery-pack.jpg`       | Historia + galería · packaging (cajas Grab)     |
+| `gallery-meatball.jpg`   | Galería · Meatball sobre fondo naranja de marca |
+| `gallery-carta.jpg`      | Galería · ilustración de la carta               |
+| `hero-grab.jpg`          | Copia de `gallery-roast.jpg` (Open Graph)       |
+
+## Cómo cambiar una foto
+
+Sustituye el `.jpg` por otro con **el mismo nombre** y aparecerá solo. Si falta
+una imagen, la web muestra un marcador con los colores de la marca (nunca stock
+ni comida generada). La carta y los precios viven en `js/main.js` (arrays
+`SANDWICHES` y `DRINKS`).
